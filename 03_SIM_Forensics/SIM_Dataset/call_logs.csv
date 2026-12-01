@@ -1,0 +1,3 @@
+﻿Call_ID,Number,Call_Type,Duration_Seconds,Timestamp
+1,+919876540002,Outgoing,120,2026-11-28 09:00
+2,+919876540003,Incoming,85,2026-11-28 10:00

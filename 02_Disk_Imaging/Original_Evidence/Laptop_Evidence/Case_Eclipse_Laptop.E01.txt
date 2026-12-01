@@ -1,0 +1,60 @@
+﻿Created By Exterro® FTK® Imager 8.3.1.6 
+
+Case Information: 
+Case Number: ECL-001
+Evidence Number: 1
+Unique description: Simulated Laptop Disk
+Examiner: Your Name
+Notes: Case Eclipse Investigation
+Encrypted Password : N/A
+
+Computer Name: LAPTOP-E199EH54
+Windows Edition: Windows 11 Home Single Language
+Windows Version: Microsoft Windows 6.3.26200.9974
+OS build: 6.3.26200
+Processor: 12th Gen Intel(R) Core(TM) i5-12450H
+Installed RAM: 8 GB
+
+--------------------------------------------------------------
+
+Information for C:\Users\ydvry\OneDrive\Desktop\Case-Eclipse-Digital-Forensics\02_Disk_Imaging\Original_Evidence\Laptop_Evidence\Case_Eclipse_Laptop:
+
+Physical Evidentiary Item (Source) Information:
+  [Device Info]
+    Source Type: Physical
+  [Drive Geometry]
+    Cylinders: 65
+    Tracks per Cylinder: 255
+    Sectors per Track: 63
+    Bytes per Sector: 512
+    Sector Count: 1,048,576
+  [Physical Drive Information]
+    Drive Model: Microsoft Virtual Disk
+    Drive Interface Type: SCSI
+    Removable drive: False
+    Source data size: 512 MB
+    Sector count:    1048576
+  [Computed Hashes]
+    MD5 Hash:    aaaac6a494cccc60b1744e989594a68e
+    SHA1 Hash:   e7678be63a02efa7b3cf593dbe83f5b404d06ad2
+
+Verification Definitions:
+  Computed hash: The hash calculated of the source media during the creation or verify process
+  Stored verification hash: The hash calculated during image acquisition and stored inside the image
+  Report hash: The hash calculated during image acquisition and stored in the image summary report
+
+Image Information:
+  Acquisition started:   Mon Nov 30 20:39:35 2026 (2026-11-30T15:09:35Z)
+  Acquisition finished:  Mon Nov 30 20:39:37 2026 (2026-11-30T15:09:37Z)
+  Segment list:
+    C:\Users\ydvry\OneDrive\Desktop\Case-Eclipse-Digital-Forensics\02_Disk_Imaging\Original_Evidence\Laptop_Evidence\Case_Eclipse_Laptop.E01
+
+Image Verification Results:
+  Verification started:  Mon Nov 30 20:39:37 2026 (2026-11-30T15:09:37Z)
+  Verification finished: Mon Nov 30 20:39:38 2026 (2026-11-30T15:09:38Z)
+  MD5 - Computed hash:             aaaac6a494cccc60b1744e989594a68e : verified
+  MD5 - Stored verification hash:  aaaac6a494cccc60b1744e989594a68e : verified
+  MD5 - Report hash:               aaaac6a494cccc60b1744e989594a68e : verified
+  SHA1 - Computed hash:            e7678be63a02efa7b3cf593dbe83f5b404d06ad2 : verified
+  SHA1 - Stored verification hash: e7678be63a02efa7b3cf593dbe83f5b404d06ad2 : verified
+  SHA1 - Report hash:              e7678be63a02efa7b3cf593dbe83f5b404d06ad2 : verified

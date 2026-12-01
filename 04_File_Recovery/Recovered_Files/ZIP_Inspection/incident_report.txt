@@ -1,0 +1,7 @@
+CASE ECLIPSE - INCIDENT REPORT
+Case ID: ECL-001
+Device: Simulated Laptop
+Incident Date: 29 November 2026
+Status: Under Investigation
+Observation: Suspicious file activity detected.
+This is fictional educational evidence.

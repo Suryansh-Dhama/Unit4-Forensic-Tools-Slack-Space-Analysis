@@ -1,0 +1,7 @@
+"Evidence_ID","File_Name","Original_Path","Format","Status","Recovered_By","Notes","SHA256","Recovery_Path"
+"ECL-001","incident_report.txt","E:\Documents\incident_report.txt","TXT","Present - Examined","Autopsy","Incident report sample","",""
+"ECL-002","messages.csv","E:\Communications\messages.csv","CSV","Present - Examined","Autopsy","Communication records","",""
+"ECL-003","cache_data.bin","E:\Documents\cache_data.bin","BIN","Present - Examined","Autopsy","Renamed-file test sample","",""
+"ECL-004","backup_bundle.zip","E:\Archives\backup_bundle.zip","ZIP","Present - Examined","Autopsy","Compressed archive","",""
+"ECL-005","login_activity.log","E:\System_Logs\login_activity.log","LOG","Present - Examined","Autopsy","Login activity records","",""
+"ECL-006","deleted_draft.txt","E:\Documents\deleted_draft.txt","TXT","Recovered - Verified","Autopsy","Deleted file recovered successfully; SHA-256 calculated","89FDA0E8ECF8FA054C50157B9DBCE0702F78B85DC9977466773AEAB2A83EFA49","C:\Users\ydvry\OneDrive\Desktop\Case-Eclipse-Digital-Forensics\04_File_Recovery\Recovered_Files\deleted_draft.txt"

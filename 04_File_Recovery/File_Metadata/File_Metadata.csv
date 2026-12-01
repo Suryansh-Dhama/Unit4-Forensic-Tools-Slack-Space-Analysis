@@ -1,0 +1,6 @@
+"FileName","OriginalPath","SizeBytes","Format","SHA256","LastModified","Status","ExaminedBy"
+"backup_bundle.zip","E:\Archives\backup_bundle.zip","313",".zip","4B61AE5DAF45A5B250DDA0972FD828507E9F175D718C9DCB0FD7CD84912C6C08","30-11-2026 20:18:15","Present - Examined","FTK Imager / PowerShell"
+"messages.csv","E:\Communications\messages.csv","285",".csv","9C3734D43F13F8F48CA1BA701CC7E006C6C510F171C852818040A627AFA97B2D","30-11-2026 20:18:14","Present - Examined","FTK Imager / PowerShell"
+"cache_data.bin","E:\Documents\cache_data.bin","147",".bin","B339D71F68E844ECEDB287D2A305279954353B1A0FE4BE160CCB30E961452BB7","30-11-2026 20:18:14","Present - Examined","FTK Imager / PowerShell"
+"incident_report.txt","E:\Documents\incident_report.txt","222",".txt","1D6B0E6CB4C63F206DAF9A14CD45B4C9E5CAAFD6F7E13FF0313BF72C9401F568","30-11-2026 20:18:14","Present - Examined","FTK Imager / PowerShell"
+"login_activity.log","E:\System_Logs\login_activity.log","182",".log","904A8EACCA5A45746C3CE4BB3EE9357DBB4D4EA263E6919D88E28295B566B9BD","30-11-2026 20:18:14","Present - Examined","FTK Imager / PowerShell"
