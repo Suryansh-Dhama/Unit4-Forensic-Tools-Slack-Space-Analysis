@@ -1,0 +1,10 @@
+Tool: FTK Imager
+
+Observation:
+The E01 evidence image and NTFS partition were loaded successfully.
+The evidence structure was examined.
+A direct View File in Hex option was not available for the selected file.
+Therefore, Slack Space extraction was not completed in FTK Imager.
+
+Limitation:
+Autopsy was used for the actual Slack Space entry examination and extraction.

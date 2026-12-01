@@ -1,0 +1,16 @@
+COMPARATIVE STUDY: AUTOPSY VS FTK IMAGER
+
+| Feature | Autopsy | FTK Imager |
+|---|---|---|
+| Main Purpose | Digital forensic analysis | Evidence acquisition and examination |
+| Evidence Image | E01 image loaded and examined | E01 image loaded successfully |
+| Slack Space | Slack entry identified and extracted | Direct Slack extraction was not completed in this practical |
+| Hex Examination | Hex view examined | View menu examined; direct file Hex option was unavailable |
+| Recovery Result | Extracted 4096-byte entry contained only 00 bytes | No Slack content recovered |
+| Automation | Supports ingest modules and automated analysis | Supports evidence acquisition and verification workflows |
+| Reporting | Supports generating forensic reports | Supports exporting evidence and file listings |
+| Strength | Detailed file-system analysis and artifact examination | Evidence imaging, verification and file examination |
+| Limitation | Results depend on available evidence and configuration | Advanced analysis may require additional forensic tools |
+
+PRACTICAL CONCLUSION:
+Autopsy was more useful for the Slack Space examination in this practical because it exposed and allowed extraction of the Slack entry. FTK Imager successfully loaded the evidence image, but Slack Space extraction was not completed through the options available during this exercise.

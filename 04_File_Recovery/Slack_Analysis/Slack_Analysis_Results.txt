@@ -1,0 +1,14 @@
+CASE: Assignment 2 - Slack Space Analysis
+
+Evidence: deleted_draft.txt-slack
+Tool: Autopsy
+Extracted Size: 4096 bytes
+SHA-256: AD7FACB2586FC6E966C004D7D1D16B024F5805FF7CB47C7A85DABD8B48892CA7
+
+Observation:
+The extracted Slack Space entry contained only zero-valued bytes (00).
+No readable text or meaningful residual content was identified.
+
+Conclusion:
+Slack Space was identified and extracted successfully.
+However, meaningful data recovery was unsuccessful in this sample.
